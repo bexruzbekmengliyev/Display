@@ -1,0 +1,64 @@
+h1 {
+    text-align: center;
+    color: rgb(139, 160, 160);
+}
+body {
+    background-color: bisque;
+    margin: 50px;
+    border: 4px solid black
+   
+}
+p{
+display: inline;
+color: rgb(24, 55, 55);  
+background-color: aqua;
+padding-left: 0px;
+
+}
+section {
+    border-radius: 30%;
+  
+    padding-top: 60px;
+    padding-bottom: 60px;
+    margin: 30px;
+    background-attachment
+}
+   table {
+            width: 60%;
+            border-collapse: collapse;
+            margin: 20px auto;
+        }
+        th, td {
+            border: 1px solid black;
+            padding: 10px;
+            text-align: center;
+        }
+        th {
+            background-color: lightblue;
+        }
+        h3 {
+            display: inline;
+            background-color: aquamarine;
+        }
+        span {
+            background-color: rgb(234, 234, 234);
+            display: inline;
+            color: rgb(88, 93, 97);
+            text-align: center;
+            display: block;
+           margin: 50px;
+    border: 4px
+     solid black
+        } 
+        section {
+            border: 2px;
+        }
+        div {
+            background-color: yellow;
+            display: inline-block;
+            padding: 10px;
+            margin: 5px;
+        }
+
+    
+        
